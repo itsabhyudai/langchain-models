@@ -1,4 +1,4 @@
-# LangChain Models
+# LangChain Playground
 
 Hands-on LangChain examples covering chat models, legacy LLM usage, embeddings, prompt templates, and structured output.
 
